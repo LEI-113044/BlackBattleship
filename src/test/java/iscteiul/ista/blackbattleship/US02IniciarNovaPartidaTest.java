@@ -27,7 +27,7 @@ public class US02IniciarNovaPartidaTest {
     @BeforeEach
     public void setUp() {
         driver = new ChromeDriver();
-        driver.manage().window().setSize(new Dimension(1077, 816));
+        driver.manage().window().setSize(new Dimension(1076, 816));
         driver.get("https://papergames.io/en/battleship");
         gamePage = new US02IniciarNovaPartida(driver);
     }
@@ -43,16 +43,17 @@ public class US02IniciarNovaPartidaTest {
     }
 
     /**
-     * Inicia uma partida, aceita o consentimento e regista o jogador convidado.
+     * Aceita o consentimento, inicia uma partida e regista o jogador convidado.
      */
     @Test
     @DisplayName("US02 – Iniciar uma nova partida")
     public void shouldStartANewGame() {
-        gamePage.selectNewGameOption();
         gamePage.acceptCookieConsent();
+        gamePage.selectNewGameOption();
         gamePage.registerPlayer("Afonso");
+        gamePage.continueRegistration();
 
-        assertTrue(gamePage.isPlayerRegistrationClosed(),
-                "O formulário de registo deve fechar após submeter o nome do jogador.");
+        assertTrue(gamePage.isGameBoardAvailable(),
+                "O tabuleiro deve estar disponível depois de iniciar a partida.");
     }
 }

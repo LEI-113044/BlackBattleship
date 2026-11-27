@@ -27,7 +27,7 @@ public class US08EfetuarDisparoTest {
     @BeforeEach
     public void setUp() {
         driver = new ChromeDriver();
-        driver.manage().window().setSize(new Dimension(1077, 816));
+        driver.manage().window().setSize(new Dimension(1076, 816));
         driver.get("https://papergames.io/en/battleship");
         battleshipPage = new US08EfetuarDisparo(driver);
     }
@@ -43,16 +43,18 @@ public class US08EfetuarDisparoTest {
     }
 
     /**
-     * Seleciona uma opção de jogo e clica no alvo para efetuar um disparo.
+     * Aceita o consentimento, prepara a partida e seleciona uma célula para disparar.
      */
     @Test
     @DisplayName("US08 – Efetuar um disparo")
     public void shouldFireAtHoveredTarget() {
-        battleshipPage.hoverOverFirstGameOption();
-        battleshipPage.selectSecondGameOption();
-        battleshipPage.fireAtHoveredTarget();
-
-        assertTrue(battleshipPage.isOnBattleshipPage(),
-                "Após o disparo, o navegador deve continuar na página de Batalha Naval.");
+        battleshipPage.acceptCookieConsent();
+        battleshipPage.hoverOverGameOption();
+        battleshipPage.selectGameOption();
+        battleshipPage.registerPlayer("Afonso");
+        battleshipPage.continueRegistration();
+        assertTrue(battleshipPage.isShotTargetVisible(),
+                "Deve existir um alvo visível no tabuleiro antes do disparo.");
+        battleshipPage.fireAtTarget();
     }
 }

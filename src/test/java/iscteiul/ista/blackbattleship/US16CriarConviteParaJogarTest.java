@@ -27,7 +27,7 @@ public class US16CriarConviteParaJogarTest {
     @BeforeEach
     public void setUp() {
         driver = new ChromeDriver();
-        driver.manage().window().setSize(new Dimension(1078, 816));
+        driver.manage().window().setSize(new Dimension(1076, 816));
         driver.get("https://papergames.io/en/battleship");
         gamePage = new US16CriarConviteParaJogar(driver);
     }
@@ -43,18 +43,19 @@ public class US16CriarConviteParaJogarTest {
     }
 
     /**
-     * Cria uma partida e aciona o controlo para copiar o convite.
+     * Aceita o consentimento, regista o jogador e aciona a cópia do convite.
      */
     @Test
     @DisplayName("US16 – Criar um convite para jogar")
     public void shouldCreateAndCopyGameInvite() {
-        gamePage.hoverOverSecondGameOption();
-        gamePage.hoverOverFirstGameOption();
+        gamePage.acceptCookieConsent();
+        gamePage.hoverOverFirstGameOptionControl();
         gamePage.selectFirstGameOption();
-        gamePage.hoverOverFirstGameOption();
+        gamePage.registerPlayer("Afonso");
+        gamePage.continueRegistration();
 
         assertTrue(gamePage.isCopyInviteControlVisible(),
-                "O controlo para copiar o convite deve estar visível.");
+                "O link do convite deve estar visível antes de ser copiado.");
         gamePage.copyInvite();
     }
 }

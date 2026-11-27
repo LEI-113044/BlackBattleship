@@ -27,7 +27,7 @@ public class US19AbandonarPartidaTest {
     @BeforeEach
     public void setUp() {
         driver = new ChromeDriver();
-        driver.manage().window().setSize(new Dimension(1078, 816));
+        driver.manage().window().setSize(new Dimension(1076, 816));
         driver.get("https://papergames.io/en/battleship");
         gamePage = new US19AbandonarPartida(driver);
     }
@@ -43,13 +43,16 @@ public class US19AbandonarPartidaTest {
     }
 
     /**
-     * Inicia uma partida, solicita o abandono e confirma a ação.
+     * Regista o jogador, solicita o abandono da partida e confirma a ação.
      */
     @Test
     @DisplayName("US19 – Abandonar uma partida")
     public void shouldAbandonGame() {
-        gamePage.hoverOverFirstGameOption();
+        gamePage.acceptCookieConsent();
         gamePage.selectSecondGameOption();
+        gamePage.registerPlayer("Afonso");
+        gamePage.continueRegistration();
+        gamePage.openSettingsMenu();
         gamePage.hoverOverAbortGameButton();
         gamePage.selectAbortGame();
         gamePage.confirmLeaveGame();

@@ -2,7 +2,6 @@ package iscteiul.ista.blackbattleship;
 
 import java.time.Duration;
 import org.openqa.selenium.By;
-import org.openqa.selenium.Keys;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.ui.ExpectedConditions;
@@ -17,14 +16,17 @@ import org.openqa.selenium.support.ui.WebDriverWait;
  */
 public class US02IniciarNovaPartida {
 
-    private static final By NEW_GAME_OPTION =
-            By.cssSelector(".w-100:nth-child(1) .flex-grow-1");
     private static final By COOKIE_CONSENT_BUTTON =
-            By.cssSelector(".fc-cta-consent");
+            By.cssSelector(".fc-cta-consent > .fc-button-label");
+    private static final By NEW_GAME_OPTION =
+            By.cssSelector(".w-100:nth-child(2) > .btn .flex-grow-1");
     private static final By PLAYER_NAME_FIELD =
             By.cssSelector(".input-xl");
+    private static final By CONTINUE_BUTTON =
+            By.cssSelector(".p-3 > .btn");
+    private static final By GAME_BOARD_TARGET =
+            By.cssSelector(".target");
 
-    private final WebDriver driver;
     private final WebDriverWait wait;
 
     /**
@@ -33,15 +35,7 @@ public class US02IniciarNovaPartida {
      * @param driver navegador controlado pelo teste
      */
     public US02IniciarNovaPartida(WebDriver driver) {
-        this.driver = driver;
         this.wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-    }
-
-    /**
-     * Seleciona a opção para iniciar uma nova partida.
-     */
-    public void selectNewGameOption() {
-        wait.until(ExpectedConditions.elementToBeClickable(NEW_GAME_OPTION)).click();
     }
 
     /**
@@ -52,24 +46,38 @@ public class US02IniciarNovaPartida {
     }
 
     /**
-     * Preenche o nome do jogador e submete o formulário com Enter.
+     * Seleciona a opção de jogo usada no cenário US02.
+     */
+    public void selectNewGameOption() {
+        wait.until(ExpectedConditions.elementToBeClickable(NEW_GAME_OPTION)).click();
+    }
+
+    /**
+     * Preenche o nome do jogador no formulário de registo.
      *
      * @param playerName nome a usar na partida
      */
     public void registerPlayer(String playerName) {
         WebElement nameField = wait.until(
                 ExpectedConditions.visibilityOfElementLocated(PLAYER_NAME_FIELD));
+        nameField.clear();
         nameField.sendKeys(playerName);
-        nameField.sendKeys(Keys.ENTER);
     }
 
     /**
-     * Aguarda que o formulário de identificação do jogador deixe de estar visível.
-     *
-     * @return {@code true} quando o formulário foi fechado; {@code false} se
-     *         continuar visível após o tempo limite
+     * Submete o formulário de registo através do botão de continuação.
      */
-    public boolean isPlayerRegistrationClosed() {
-        return wait.until(ExpectedConditions.invisibilityOfElementLocated(PLAYER_NAME_FIELD));
+    public void continueRegistration() {
+        wait.until(ExpectedConditions.elementToBeClickable(CONTINUE_BUTTON)).click();
+    }
+
+    /**
+     * Aguarda que o tabuleiro fique disponível para jogar.
+     *
+     * @return {@code true} quando um alvo do tabuleiro está visível
+     */
+    public boolean isGameBoardAvailable() {
+        return wait.until(ExpectedConditions.visibilityOfElementLocated(GAME_BOARD_TARGET))
+                .isDisplayed();
     }
 }
