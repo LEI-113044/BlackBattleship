@@ -1,0 +1,466 @@
+{
+  "id": "1ddeb906-bca1-479e-9d72-6f238705f6b8",
+  "version": "2.0",
+  "name": "TestSuite_113044",
+  "url": "https://papergames.io/en/battleship",
+  "tests": [{
+    "id": "c1408119-985d-42f4-a4cb-2aba7a13a2e8",
+    "name": "UserStoryTest1",
+    "commands": [{
+      "id": "cde117dc-7338-411d-88db-5d9504596ccf",
+      "comment": "",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "794867bd-4edd-4afa-9a28-f8114b873e62",
+      "comment": "",
+      "command": "assertTitle",
+      "target": "Battleships: Battleship Online, Free Online Battleship Game",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "3cc3ff00-c417-455a-9d76-15dd33efc184",
+      "comment": "",
+      "command": "assertText",
+      "target": "xpath=//h1[contains(.,'Battleship Online')]",
+      "targets": [
+        ["css=.h3", "css:finder"],
+        ["xpath=//h1", "xpath:position"],
+        ["xpath=//h1[contains(.,'Battleship Online')]", "xpath:innerText"]
+      ],
+      "value": "Battleship Online"
+    }, {
+      "id": "180d0a28-aaa4-4e6c-b27b-d071c140c3a9",
+      "comment": "",
+      "command": "assertElementPresent",
+      "target": "css=.w-100:nth-child(1) .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(1) .flex-grow-1", "css:finder"],
+        ["xpath=//span[2]/span", "xpath:position"]
+      ],
+      "value": "Play with a friend"
+    }, {
+      "id": "f29c19a1-3ae4-45f0-895a-67371e494c68",
+      "comment": "",
+      "command": "assertElementPresent",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": "Play vs robot"
+    }, {
+      "id": "bacda84a-30fc-4f53-97fe-982c7e5f2bb3",
+      "comment": "",
+      "command": "assertElementPresent",
+      "target": "css=.position-relative > .front",
+      "targets": [
+        ["css=.position-relative > .front", "css:finder"],
+        ["xpath=//a/span[2]", "xpath:position"]
+      ],
+      "value": "Create Tournament"
+    }, {
+      "id": "e90e1090-a007-4a80-8998-8e85bd461c46",
+      "comment": "",
+      "command": "assertElementPresent",
+      "target": "css=.d-flex > .fw-normal:nth-child(1)",
+      "targets": [
+        ["css=.d-flex > .fw-normal:nth-child(1)", "css:finder"],
+        ["xpath=//span[2]/span/span/span", "xpath:position"]
+      ],
+      "value": "Play online"
+    }]
+  }, {
+    "id": "36423f63-c227-4a6b-a47e-e92f4f3d189e",
+    "name": "UserStoryTest3",
+    "commands": [{
+      "id": "648f6f3b-3146-4f65-86d9-6f3609460c64",
+      "comment": "",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e8ebeebe-9aef-44ac-910d-51c652acbf07",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.flex-grow-1 > .mdc-icon-button > .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.flex-grow-1 > .mdc-icon-button > .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//span/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "27a95c84-d86a-46f5-b242-3403a7f0b494",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.flex-grow-1 > .mdc-icon-button > .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.flex-grow-1 > .mdc-icon-button > .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//span/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "bce6d82c-d3b3-4139-b366-a9b380b2a50c",
+      "comment": "",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "aeaab327-ac60-4c6f-bc25-cb4a708decd1",
+      "comment": "",
+      "command": "type",
+      "target": "css=.input-xl",
+      "targets": [
+        ["css=.input-xl", "css:finder"],
+        ["xpath=//input[@type='text']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/section/div/div/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "Teste"
+    }, {
+      "id": "0435f914-7b0d-4ecd-9204-3a37f94ed0e2",
+      "comment": "",
+      "command": "click",
+      "target": "css=.p-3 > .btn",
+      "targets": [
+        ["css=.p-3 > .btn", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button", "xpath:idRelative"],
+        ["xpath=//footer/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Continue')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "a43f43f0-b478-423c-ad01-1462260ddc2c",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.position-relative > .front",
+      "targets": [
+        ["css=.position-relative > .front", "css:finder"],
+        ["xpath=//a/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ad05495d-5a54-4cb1-a674-a617456da45f",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.position-relative > .front",
+      "targets": [
+        ["css=.position-relative > .front", "css:finder"],
+        ["xpath=//a/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "67e5b11f-1cc4-4ec3-9075-339bd71d1c00",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn > .front",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "8f7dd9b1-322d-4b35-9784-af1189c0d8b2",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(2) > .btn > .front",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "8aaeaef2-bc5c-48ac-924d-e411f7788507",
+      "comment": "",
+      "command": "click",
+      "target": "css=.no-hit",
+      "targets": [
+        ["css=.no-hit", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "dd9df6e0-535e-4d2b-8e0c-4b9ebcaeb296",
+      "comment": "",
+      "command": "click",
+      "target": "css=.target",
+      "targets": [
+        ["css=.target", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "03ad5b2b-88d6-4d8f-9367-bf4b467aa1b6",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "dde9de96-f618-485b-bebd-97c02cfc3f1f",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "c5b9ad9a-2715-4be4-b289-ac467e19c99f",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn",
+      "targets": [
+        ["css=.btn", "css:finder"],
+        ["xpath=//span/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Resign')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "ae09754a-e3da-495d-92c1-da5db28cd61c",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn-danger",
+      "targets": [
+        ["css=.btn-danger", "css:finder"],
+        ["xpath=(//button[@type='button'])[3]", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp1']/div/div/app-confirm-leave-dialog/app-dialog-layout/div/footer/button[2]", "xpath:idRelative"],
+        ["xpath=//footer/button[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "2dc409a6-a4cc-4372-8739-454f88504a4a",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "da4bf307-8150-4589-ba2b-c90c1258b45c",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(2) > .btn .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "f65a1449-de40-42ed-aeb5-eacae0eedcf3",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.pg-card > .w-100:nth-child(1) .flex-grow-1",
+      "targets": [
+        ["css=.pg-card > .w-100:nth-child(1) .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "75bab77f-28cb-4815-a4f6-e473d87b6f2a",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.pg-card > .w-100:nth-child(1) .flex-grow-1",
+      "targets": [
+        ["css=.pg-card > .w-100:nth-child(1) .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ac7828ef-4762-46a5-8743-d35fe677ea60",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.ng-star-inserted:nth-child(1) > .btn > .front",
+      "targets": [
+        ["css=.ng-star-inserted:nth-child(1) > .btn > .front", "css:finder"],
+        ["xpath=//app-juicy-button/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "7fb215b6-1100-4ab4-976d-d89a91bafaca",
+    "name": "UserStoryTest4",
+    "commands": [{
+      "id": "47d13852-6870-4706-8482-408a6c2de44c",
+      "comment": "",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "8d7a743f-599c-4486-96bc-053100e95edd",
+      "comment": "",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "cf357a07-2ba0-45b9-8e24-55e2326ed0bd",
+      "comment": "",
+      "command": "click",
+      "target": "css=.p-3 > .btn",
+      "targets": [
+        ["css=.p-3 > .btn", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button", "xpath:idRelative"],
+        ["xpath=//footer/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Continue')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "cc068569-5dd8-442b-a433-cee3ce919cdb",
+      "comment": "",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "d856a8b8-4bad-4fe0-88b5-0d199f24a26e",
+      "comment": "",
+      "command": "click",
+      "target": "css=.input-xl",
+      "targets": [
+        ["css=.input-xl", "css:finder"],
+        ["xpath=//input[@type='text']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp1']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/section/div/div/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "d2214007-84c2-4573-a88a-adb26fd028f0",
+      "comment": "",
+      "command": "sendKeys",
+      "target": "css=.position-relative > .ng-untouched",
+      "targets": [],
+      "value": "Teste"
+    }, {
+      "id": "1c96df45-2809-461d-931d-b26688b5d171",
+      "comment": "",
+      "command": "click",
+      "target": "css=.p-3 > .btn",
+      "targets": [
+        ["css=.p-3 > .btn", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp1']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button", "xpath:idRelative"],
+        ["xpath=//footer/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Continue')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "962eefdb-0976-4118-a74a-927fc69fba1b",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=.ng-star-inserted:nth-child(1) > .undefined:nth-child(1) > .intersection",
+      "targets": [
+        ["css=.ng-star-inserted:nth-child(1) > .undefined:nth-child(1) > .intersection", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "27ed64ab-16e9-4c66-b0a9-152eed65d6f4",
+      "comment": "",
+      "command": "storeXpathCount",
+      "target": "",
+      "targets": [],
+      "value": "100"
+    }, {
+      "id": "286afade-605f-4ddf-b72e-411affc1523e",
+      "comment": "",
+      "command": "assert",
+      "target": "${totalCelulas} == 100",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "eb569f79-5d87-4309-80a7-7fdb0911b7bc",
+    "name": "UserStoryTest5",
+    "commands": [{
+      "id": "8e4aa2f9-6497-4a10-a2b5-2a3b031fbacd",
+      "comment": "",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e7a4a5c1-3d09-4126-9169-4ce15a7e8f8e",
+      "comment": "",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "09b50e31-6ae9-4cb0-a2b1-f20437b7d72e",
+      "comment": "",
+      "command": "type",
+      "target": "css=.input-xl",
+      "targets": [
+        ["css=.input-xl", "css:finder"],
+        ["xpath=//input[@type='text']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/section/div/div/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "Teste"
+    }, {
+      "id": "d42b8b00-54e1-45a7-bdf7-0108c24d875d",
+      "comment": "",
+      "command": "click",
+      "target": "css=.p-3 > .btn",
+      "targets": [
+        ["css=.p-3 > .btn", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button", "xpath:idRelative"],
+        ["xpath=//footer/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Continue')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "47fe17f4-d0ce-4326-a616-9054ab64038f",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=.ng-star-inserted:nth-child(1) > .undefined:nth-child(1) > .intersection",
+      "targets": [
+        ["css=.ng-star-inserted:nth-child(1) > .undefined:nth-child(1) > .intersection", "css:finder"]
+      ],
+      "value": "30000"
+    }, {
+      "id": "76cc9d59-d6e1-4bd7-86da-1e66f69008dc",
+      "comment": "",
+      "command": "assertElementPresent",
+      "target": "css=.cell-1-1 > .magictime",
+      "targets": [
+        ["css=.cell-1-1 > .magictime", "css:finder"],
+        ["xpath=//table[@id='board_6b1446989449e327051d7b9b']/tr[2]/td[2]/div", "xpath:idRelative"],
+        ["xpath=//td[2]/div", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "be076d90-a4fe-4663-9703-7da60591e3dc",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": []
+  }],
+  "urls": ["https://papergames.io/en/battleship"],
+  "plugins": []
+}
