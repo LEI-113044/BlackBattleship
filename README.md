@@ -1,5 +1,9 @@
 # BlackBattleship
 
+## Vídeo de demonstração
+
+[Ver demonstração da Selenium Suite](https://youtu.be/8WwLevQ4BBs)
+
 ### Membros
 
 | Curso | Número | Nome |
