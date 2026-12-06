@@ -1,0 +1,268 @@
+{
+  "id": "41a05748-509c-409e-b804-7ba5de9830d2",
+  "version": "2.0",
+  "name": "TestSuite_101283",
+  "url": "https://papergames.io/en/battleship",
+  "tests": [{
+    "id": "29b1839d-47e4-4d11-9a48-e60fc5cd4c9a",
+    "name": "UserStoryTest13",
+    "commands": [{
+      "id": "717c27d2-062a-4f0f-9f21-e19dff74a8f1",
+      "comment": "Entrar na partida",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "93723739-ecd8-4c81-a656-919c32f7305b",
+      "comment": "Meter a janela com 1936x1048",
+      "command": "setWindowSize",
+      "target": "1936x1048",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "72db3d4b-4898-4713-99ad-e53dba611a0d",
+      "comment": "Começar jogo com bot",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a73f1070-946e-4e35-a447-dffc0901694f",
+      "comment": "Esperar inicio da partida",
+      "command": "pause",
+      "target": "8000",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b74f70bf-9e7e-4fb1-beae-72b5f435f3b2",
+      "comment": "Verificar indicador de jogador ativo",
+      "command": "assertElementPresent",
+      "target": "css=.progress-circle > circle",
+      "targets": [
+        ["css=.progress-circle > circle", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "150d591d-0923-453a-87ba-5cb9fb0ea7ba",
+      "comment": "Disparar no tabuleiro de ataque",
+      "command": "click",
+      "target": "xpath=(//*[contains(@class,'cell-5-5')])[2]/*[contains(@class,'intersection')]",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "1b499155-3493-468b-8bed-120259fc1ffa",
+      "comment": "Esperar registo do disparo",
+      "command": "pause",
+      "target": "2000",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "fee40f72-a7b4-41ce-b371-c2dd7bac285f",
+      "comment": "Verificar indicador após o tiro",
+      "command": "assertElementPresent",
+      "target": "css=.progress-circle > circle",
+      "targets": [
+        ["css=.progress-circle > circle", "css:finder"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "bd44f7e4-098a-4b98-997a-a99ce956164e",
+    "name": "UserStoryTest12",
+    "commands": [{
+      "id": "92ebfbd8-6a3f-4370-883e-98d02e87adfe",
+      "comment": "Entrar na partida",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "2ee73bad-acaa-4d5f-8b51-7364b95d31c8",
+      "comment": "Meter a janela com 1936x1048",
+      "command": "setWindowSize",
+      "target": "1936x1048",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "693a2196-e750-4c49-8866-0e24f501ec27",
+      "comment": "Começar jogo com bot",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "26e2a77c-4f16-4e95-94dc-8e8a87f58cd7",
+      "comment": "Esperar inicio da partida",
+      "command": "pause",
+      "target": "8000",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b63fa58a-f7d3-4bd4-b1ff-8c4419b9edd0",
+      "comment": "Verificar indicador de jogador ativo",
+      "command": "assertElementPresent",
+      "target": "css=.progress-circle > circle",
+      "targets": [
+        ["css=.progress-circle > circle", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "3aeca0c0-a96c-4b49-94fb-bdb9ea5ec727",
+      "comment": "Disparar no tabuleiro de ataque",
+      "command": "click",
+      "target": "xpath=(//*[contains(@class,'cell-5-5')])[2]/*[contains(@class,'intersection')]",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "c518fd65-0484-43d5-8caf-cb55689a8bb6",
+      "comment": "Esperar pela jogada do adversário",
+      "command": "waitForElementPresent",
+      "target": "xpath=(//*[contains(@class,'no-hit') or contains(concat(' ',normalize-space(@class),' '),' hit ')])[2]",
+      "targets": [],
+      "value": "180000"
+    }, {
+      "id": "c036a792-ec86-4b53-b3ee-f784aec4f851",
+      "comment": "Verificar que o turno voltou ao jogador",
+      "command": "assertElementPresent",
+      "target": "css=.progress-circle > circle",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "a05c2016-b6cc-4f9e-b82a-b247c43460cc",
+    "name": "UserStoryTest15",
+    "commands": [{
+      "id": "95309eaf-94b0-4696-a584-bc099debcf9a",
+      "comment": "Entrar na partida",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9b9f952d-2060-4db8-a29c-6bdb7054eb25",
+      "comment": "Meter a janela com 1936x1048",
+      "command": "setWindowSize",
+      "target": "1936x1048",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "519b70a1-727b-417c-8386-89fdf2b3c21a",
+      "comment": "Começar jogo com bot",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9d9bca7c-a33e-4f16-a27a-38004e9aad9f",
+      "comment": "Esperar inicio da partida",
+      "command": "pause",
+      "target": "8000",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e34341a1-14c7-4d35-86e3-fc8d1be756b1",
+      "comment": "Disparar no tabuleiro de ataque",
+      "command": "click",
+      "target": "xpath=(//*[contains(@class,'cell-5-5')])[2]/*[contains(@class,'intersection')]",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9d07739d-ca8e-4a0f-a2eb-c9affa39de17",
+      "comment": "Clicar em resign",
+      "command": "click",
+      "target": "css=.btn",
+      "targets": [
+        ["css=.btn", "css:finder"],
+        ["xpath=//span/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Resign')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "ac57b0ad-5fc4-4528-a984-5cfbaf8c8576",
+      "comment": "Confirmar desistência",
+      "command": "click",
+      "target": "css=.btn-danger",
+      "targets": [
+        ["css=.btn-danger", "css:finder"],
+        ["xpath=(//button[@type='button'])[4]", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-confirm-leave-dialog/app-dialog-layout/div/footer/button[2]", "xpath:idRelative"],
+        ["xpath=//footer/button[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "f39a34f1-ac20-4919-bbda-4e2e139a9f7d",
+      "comment": "Começar jogo com bot novamente",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "7923b6ac-242d-4e87-8435-d595498c53fe",
+      "comment": "Aguardar o início da nova partida",
+      "command": "pause",
+      "target": "8000",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b924052c-4177-4e36-9691-fba792a220a5",
+      "comment": "Verificar que o tabuleiro de ataque está limpo",
+      "command": "assertElementNotPresent",
+      "target": "xpath=(//*[contains(@class,'cell-5-5')])[2]/*[contains(@class,'no-hit') or contains(concat(' ',normalize-space(@class),' '),' hit ')]",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "d979d847-c3a1-4e6a-a681-473f6c320437",
+    "name": "UserStoryTest18",
+    "commands": [{
+      "id": "5de4f95c-d19a-4bf2-8ec8-546e4fd479dc",
+      "comment": "Entrar na partida",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "35eb418a-dbf3-40a3-a885-c8f5dee8e176",
+      "comment": "Meter a janela com 1936x1048",
+      "command": "setWindowSize",
+      "target": "1936x1048",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "914091cc-513c-49d1-84a7-33bdd36bba41",
+      "comment": "Começar jogo com bot",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "2a0beba0-89a0-4e6a-b40f-59bb6a276ede",
+      "comment": "Esperar inicio da partida",
+      "command": "pause",
+      "target": "8000",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "ff303eab-e2f7-4402-92e2-7f36da9b0bd5",
+      "comment": "Verificar adversário",
+      "command": "assertText",
+      "target": "css=.flex-grow-1:nth-child(2) > .text-truncate",
+      "targets": [],
+      "value": "Paper Man"
+    }]
+  }],
+  "suites": [{
+    "id": "e769c47e-321f-4934-9f95-77da2b0afbf7",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": []
+  }],
+  "urls": ["https://papergames.io/en/battleship"],
+  "plugins": []
+}
