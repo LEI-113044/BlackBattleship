@@ -41,7 +41,11 @@
         <groupId>com.codeborne</groupId>
         <artifactId>selenide</artifactId>
         <version>7.6.0</version>
-        <scope>test</scope>
+    </dependency>
+    <dependency>
+        <groupId>org.seleniumhq.selenium</groupId>
+        <artifactId>selenium-java</artifactId>
+        <version>4.27.0</version>
     </dependency>
     <dependency>
         <groupId>org.seleniumhq.selenium</groupId>
