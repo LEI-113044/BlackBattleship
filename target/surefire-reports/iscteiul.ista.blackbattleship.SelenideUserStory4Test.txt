@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: iscteiul.ista.blackbattleship.SelenideUserStory4Test
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.253 s -- in iscteiul.ista.blackbattleship.SelenideUserStory4Test
