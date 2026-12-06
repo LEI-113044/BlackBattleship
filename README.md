@@ -266,6 +266,38 @@
 **quero** iniciar uma nova partida depois de terminar a anterior,  
 **para** voltar a jogar.
 
+### Épico 6 – Identificação e configuração da experiência de jogo
+
+| Épico | Descrição | User Stories |
+|---|---|---|
+| Épico 6 | Identificação e configuração da experiência de jogo | US21–US22 |
+
+#### US21 – Definir nickname do jogador
+
+**Como** jogador,  
+**quero** definir o meu nickname antes de entrar numa partida,  
+**para** ser identificado durante o jogo.
+
+- **Prioridade:** P1 – Muito Alta
+- **Critérios de aceitação:**
+  - Deve existir um campo para introduzir o nickname.
+  - O jogador deve conseguir confirmar o nickname escolhido.
+  - O nickname escolhido deve ser apresentado na interface da partida.
+  - O sistema deve utilizar o nickname escolhido para identificar o jogador.
+
+#### US22 – Escolher jogar contra o robot
+
+**Como** jogador,  
+**quero** escolher jogar contra um robot,  
+**para** iniciar uma partida sem precisar de convidar outro jogador.
+
+- **Prioridade:** P1 – Muito Alta
+- **Critérios de aceitação:**
+  - Deve existir a opção de jogar contra um robot.
+  - O jogador deve conseguir selecionar essa opção.
+  - O sistema deve iniciar uma partida contra o robot.
+  - A interface deve apresentar o adversário associado à partida.
+
 - **Prioridade:** P2 – Alta
 - **Critérios de aceitação:**
   - Deve existir uma opção para iniciar uma nova partida após o fim do jogo.
