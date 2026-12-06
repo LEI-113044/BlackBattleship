@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","15138","testarAlternanciaDeTurnos()","","2026-12-06","passed","2026-12-06","","iscteiul.ista.blackbattleship.US12AlterarTurnosSelenideTest","iscteiul.ista.blackbattleship.US12AlterarTurnosSelenideTest","testarAlternanciaDeTurnos"
+"","11991","testarIdentificacaoJogadorAtivo()","","2026-12-06","passed","2026-12-06","","iscteiul.ista.blackbattleship.US13IdentificarJogadorAtivoSelenideTest","iscteiul.ista.blackbattleship.US13IdentificarJogadorAtivoSelenideTest","testarIdentificacaoJogadorAtivo"
+"","18218","testarIniciarNovaPartida()","","2026-12-06","passed","2026-12-06","","iscteiul.ista.blackbattleship.US20IniciarNovaPartidaSelenideTest","iscteiul.ista.blackbattleship.US20IniciarNovaPartidaSelenideTest","testarIniciarNovaPartida"
+"","11886","testarIdentificacaoAdversario()","","2026-12-06","passed","2026-12-06","","iscteiul.ista.blackbattleship.US18IdentificarAdversarioSelenideTest","iscteiul.ista.blackbattleship.US18IdentificarAdversarioSelenideTest","testarIdentificacaoAdversario"
