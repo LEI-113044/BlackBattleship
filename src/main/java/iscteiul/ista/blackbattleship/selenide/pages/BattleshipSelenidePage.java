@@ -7,6 +7,8 @@ import static com.codeborne.selenide.Selenide.open;
 import static com.codeborne.selenide.CollectionCondition.size;
 
 import com.codeborne.selenide.SelenideElement;
+import com.codeborne.selenide.ex.ElementNotFound;
+import java.time.Duration;
 import org.openqa.selenium.By;
 import org.openqa.selenium.ElementClickInterceptedException;
 import org.openqa.selenium.support.FindBy;
@@ -38,7 +40,9 @@ public abstract class BattleshipSelenidePage {
      */
     protected final void openPortugueseBattleship() {
         open(SITE_URL + "/pt-br/");
+        dismissConsentPromptIfPresent();
         battleshipsGameLink.shouldBe(visible).click();
+        dismissConsentPromptIfPresent();
     }
 
     /**
@@ -84,12 +88,14 @@ public abstract class BattleshipSelenidePage {
     }
 
     private boolean dismissConsentPromptIfPresent() {
-        SelenideElement declineConsent =
-                $(By.cssSelector(".fc-dialog .fc-cta-do-not-consent"));
-        if (declineConsent.exists() && declineConsent.isDisplayed()) {
-            declineConsent.shouldBe(visible).click();
+        try {
+            $(By.cssSelector(
+                    ".fc-consent-root .fc-choice-dialog .fc-cta-do-not-consent"))
+                    .shouldBe(visible, Duration.ofSeconds(3))
+                    .click();
             return true;
+        } catch (ElementNotFound ignored) {
+            return false;
         }
-        return false;
     }
 }

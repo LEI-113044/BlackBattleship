@@ -59,6 +59,12 @@ public class UserStory07Page extends BattleshipSelenidePage {
      * @return normalized opponent heading text
      */
     public String getOpponentBoardHeading() {
-        return opponentHeading.shouldBe(visible).text().replaceAll("\\s+", " ").trim();
+        SelenideElement heading = opponentHeading.shouldBe(visible);
+        SelenideElement attackText = heading.$(".attack-text");
+        SelenideElement waitingText = heading.$(".wait-text");
+        SelenideElement activeText = "none".equals(attackText.getCssValue("display"))
+                ? waitingText
+                : attackText;
+        return activeText.getAttribute("innerText").replaceAll("\\s+", " ").trim();
     }
 }
