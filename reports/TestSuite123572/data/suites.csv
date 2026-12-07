@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","13902","US16 - Create a game invitation","","2026-12-04","passed","2026-12-04","","iscteiul.ista.blackbattleship.US16CriarConviteParaJogarSelenideTest","iscteiul.ista.blackbattleship.US16CriarConviteParaJogarSelenideTest","shouldCreateAGameInvitation"
+"","11675","US02 - Start a new game","","2026-12-04","passed","2026-12-04","","iscteiul.ista.blackbattleship.US02IniciarNovaPartidaSelenideTest","iscteiul.ista.blackbattleship.US02IniciarNovaPartidaSelenideTest","shouldStartANewGame"
+"","13730","US08 - Fire a shot","","2026-12-04","passed","2026-12-04","","iscteiul.ista.blackbattleship.US08EfetuarDisparoSelenideTest","iscteiul.ista.blackbattleship.US08EfetuarDisparoSelenideTest","shouldFireAShot"
