@@ -1,1 +1,7 @@
-/ficha 05- Testes caixa preta.pdf
+target/
+build/
+reports/
+allure-results/
+TestSuite101283/
+.idea/
+*.iml
