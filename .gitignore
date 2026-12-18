@@ -1,7 +1,1 @@
-target/
-build/
-reports/
-allure-results/
-TestSuite101283/
-.idea/
-*.iml
+/ficha 05- Testes caixa preta.pdf
